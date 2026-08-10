@@ -1,0 +1,59 @@
+# experiment outputs (kept on disk, never tracked)
+analysis_mist/
+analysis_mist_seed0/
+results_ablation/
+results_compayl/
+results_compayl_baselines/
+results_compayl_baselines_matched/
+results_compayl_matched/
+results_compayl_unimodal/
+results_compayl_unimodal_matched/
+eval_ablation/
+eval_compayl/
+eval_compayl_baselines/
+eval_compayl_baselines_matched/
+eval_compayl_matched/
+eval_compayl_unimodal/
+eval_compayl_unimodal_matched/
+logs/
+
+# private cohorts (GBM-German, LUSC-US) — not released; kidney/coad only
+dataset_csv/brain/
+dataset_csv/lung/
+dataset_pathology/TCGA/GBM/
+dataset_pathology/TCGA/LUSC/
+dataset_pathology/GERMAN/
+dataset_pathology/US/
+splits/brain/
+splits/lung/
+
+# patient-level TCGA/CPTAC data (genomic/clinical CSVs, TITAN embeddings) —
+# not redistributed; kept locally, regenerate per README instructions
+dataset_csv/coad/
+dataset_csv/kidney/
+dataset_pathology/TCGA/COAD/
+dataset_pathology/TCGA/KIRC/
+dataset_pathology/CPTAC/
+
+# original driver scripts referencing private GBM-German/LUSC-US cohorts —
+# kept locally, not pushed; see mist_main.sh/mist_baselines.sh/mist_ablations.sh
+# for the public kidney/coad-only versions
+compayl_seed0.sh
+compayl_baselines_seed0.sh
+compayl_matched_seed0.sh
+compayl_unimodal_seed0.sh
+ablation_lusc_us_seed0.sh
+generate_unimodal_results_table.py
+
+# python
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+
+# local Claude Code config (machine-specific paths/PIDs)
+.claude/
+
+# paper source (not part of the code release)
+latex-mist/
